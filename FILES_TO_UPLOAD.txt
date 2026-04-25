@@ -1,0 +1,95 @@
+📦 ФАЙЛЫ ДЛЯ ЗАГРУЗКИ В GITHUB
+
+✅ КОРНЕВЫЕ ФАЙЛЫ:
+- .dockerignore
+- .gitignore
+- Dockerfile
+- LICENSE
+- Program.cs
+- README.md
+- render.yaml
+- SpexsLang.csproj
+- SYNTAX.md
+- DEPLOY.md
+
+✅ ПАПКИ:
+- Pages/ (все файлы)
+  - Download.cshtml
+  - Download.cshtml.cs
+  - Docs.cshtml
+  - Docs.cshtml.cs
+  - Error.cshtml
+  - Error.cshtml.cs
+  - Index.cshtml
+  - Index.cshtml.cs
+  - Playground.cshtml
+  - Playground.cshtml.cs
+  - Privacy.cshtml
+  - Privacy.cshtml.cs
+  - Shared/
+    - _Layout.cshtml
+    - _Layout.cshtml.css
+    - _ValidationScriptsPartial.cshtml
+  - _ViewImports.cshtml
+  - _ViewStart.cshtml
+
+- Properties/
+  - launchSettings.json
+
+- examples/ (все .sxp файлы)
+  - calculator.sxp
+  - fibonacci.sxp
+  - fizzbuzz.sxp
+  - functions.sxp
+  - guess-number.sxp
+  - hello.sxp
+  - loops.sxp
+  - prime-numbers.sxp
+  - sorting.sxp
+
+- libraries/ (все .sxp файлы + README.md)
+  - README.md
+  - 60+ файлов .sxp
+
+- spexs-interpreter/
+  - src/ (все .rs файлы)
+    - lib.rs
+    - main.rs
+    - token.rs
+    - lexer.rs
+    - ast.rs
+    - parser.rs
+    - interpreter.rs
+  - Cargo.toml
+  - .gitignore
+
+- wwwroot/
+  - css/
+    - site.css
+  - downloads/
+    - spexs-windows-x64.exe
+    - README.txt
+    - BUILD_INSTRUCTIONS.md
+  - js/
+    - site.js
+  - favicon.png
+  - logo.png
+  - logo-text.png
+
+❌ НЕ ЗАГРУЖАТЬ:
+- bin/
+- obj/
+- icon/
+- library_for_spexs/
+- .vs/
+- .vscode/
+- .idea/
+- target/
+- *.user
+- *.suo
+- Cargo.lock
+- любые временные файлы
+
+💡 СОВЕТ:
+Используй GitHub Desktop или git командную строку для загрузки.
+.gitignore автоматически исключит ненужные файлы.
